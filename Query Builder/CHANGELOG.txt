@@ -2,7 +2,7 @@ CHANGELOG
 =========
 v2.3.00
 -------
-Fixed process scripts so direct link can run them
+Updated favourite actions to post directly to the process script
 
 v2.2.02
 -------
